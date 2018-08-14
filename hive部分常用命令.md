@@ -1,5 +1,5 @@
 //显示当前所在数据库
-	set hive.cli.print.current.db=true;
+        set hive.cli.print.current.db=true;
 	set hive.cli.print.current.db=false; (不显示)
 
 //查看表结构
